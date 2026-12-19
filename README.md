@@ -1,4 +1,4 @@
-# 🧙 Gerador de NPCs para RPG - API REST
+# Gerador de NPCs para RPG - API REST
 
 Uma API REST desenvolvida em **Java** utilizando **Spring Boot** para geração automática de NPCs (Non-Player Characters) para jogos de RPG.
 
@@ -6,7 +6,7 @@ O projeto foi desenvolvido com o objetivo de praticar conceitos de desenvolvimen
 
 ---
 
-# 📖 Sobre o projeto
+# Sobre o projeto
 
 A API permite gerar NPCs de forma automática utilizando um sistema de composição de nomes baseado em **prefixos** e **sufixos** armazenados em banco de dados.
 
@@ -22,7 +22,7 @@ Todos os NPCs gerados ficam registrados no banco de dados, podendo ser consultad
 
 ---
 
-# 🚀 Tecnologias utilizadas
+# Tecnologias utilizadas
 
 - Java 21
 - Spring Boot
@@ -36,7 +36,7 @@ Todos os NPCs gerados ficam registrados no banco de dados, podendo ser consultad
 
 ---
 
-# 🏗 Arquitetura
+# Arquitetura
 
 O projeto segue a arquitetura **MVC (Model-View-Controller)**.
 
@@ -54,7 +54,7 @@ Além da arquitetura MVC, foram utilizados DTOs para comunicação entre cliente
 
 ---
 
-# 📂 Estrutura do projeto
+# Estrutura do projeto
 
 ```text
 src
@@ -76,7 +76,7 @@ src
 
 ---
 
-# 📌 Funcionalidades
+# Funcionalidades
 
 - Cadastro de usuários
 - Login
@@ -89,7 +89,7 @@ src
 
 ---
 
-# 🎲 Como funciona a geração dos nomes
+# Como funciona a geração dos nomes
 
 Ao gerar um NPC, a API consulta o banco de dados buscando:
 
@@ -113,7 +113,7 @@ Como os prefixos e sufixos ficam armazenados no banco de dados, é possível adi
 
 ---
 
-# 🗄 Banco de Dados
+# Banco de Dados
 
 O banco foi modelado para permitir fácil expansão da aplicação.
 
@@ -169,7 +169,7 @@ SUFFIX
 
 ---
 
-# 🔒 Segurança
+# Segurança
 
 A API utiliza Spring Security.
 
@@ -191,7 +191,7 @@ Todos os endpoints relacionados aos NPCs exigem autenticação.
 
 ---
 
-# 📦 Endpoints
+# Endpoints
 
 ## Autenticação
 
@@ -269,7 +269,7 @@ GET /npc/allnpcs
 
 ---
 
-# 📤 Exemplo de resposta
+# Exemplo de resposta
 
 ```json
 {
@@ -284,7 +284,7 @@ GET /npc/allnpcs
 
 ---
 
-# 📑 DTOs
+# DTOs
 
 A aplicação utiliza DTOs para separar a camada de persistência da camada de comunicação.
 
@@ -312,7 +312,7 @@ NpcResponseDTO
 
 ---
 
-# 📚 Documentação
+# Documentação
 
 A documentação da API foi desenvolvida utilizando Swagger/OpenAPI.
 
@@ -376,7 +376,7 @@ ou execute a classe principal pelo IntelliJ.
 
 ---
 
-# 🧪 Testes
+# Testes
 
 Os endpoints podem ser testados utilizando:
 
@@ -386,7 +386,7 @@ Os endpoints podem ser testados utilizando:
 
 ---
 
-# 💡 Objetivos do projeto
+# Objetivos do projeto
 
 Este projeto foi desenvolvido para colocar em prática conhecimentos em:
 
@@ -405,7 +405,7 @@ Este projeto foi desenvolvido para colocar em prática conhecimentos em:
 
 ---
 
-# 👨‍💻 Desenvolvedores
+# Desenvolvedores
 
 Projeto desenvolvido por:
 
@@ -414,6 +414,6 @@ Projeto desenvolvido por:
 
 ---
 
-# 📄 Licença
+# Licença
 
 Este projeto foi desenvolvido para fins acadêmicos e de aprendizado.
